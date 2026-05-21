@@ -1,4 +1,4 @@
-# Kelyn Crandall — Backend Engineer & Systems Architect
+# Kelyn Crandall | Backend Engineer & Systems Architect
 
 I build scalable backend systems for startups and companies that can't afford slow infrastructure.
 Based in Kansas City. 6+ years shipping production Go services, microservices architectures, and cloud infrastructure that handles real traffic.
