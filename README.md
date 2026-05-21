@@ -27,10 +27,10 @@ From zero to production in 2–6 weeks. Scale-ready from day one.
 
 ```
 Languages:     Go · Python · JavaScript / TypeScript
-Backend:       Microservices · REST · templ · HTMX
+Backend:       Microservices · REST · GORM · Casbin
 Infrastructure: Linode · AWS · Kubernetes · Terraform · Docker
 Databases:     PostgreSQL · SQLite · Redis
-Frontend:      HTMX · React (when needed, not by default)
+Frontend:      HTMX · templ · React (when needed, not by default)
 ```
 
 ---
